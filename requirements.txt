@@ -1,0 +1,13 @@
+
+streamlit
+numpy
+pandas
+scipy
+librosa
+soundfile
+plotly
+matplotlib
+scikit-learn
+audio-separator[cpu]
+audio-separator
+audioread
